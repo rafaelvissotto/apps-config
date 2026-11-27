@@ -1,12 +1,14 @@
 [tools]
 ast-grep = "latest"
 bun = "latest"
+copilot = "latest"
 fzf = "latest"
 gitleaks = "latest"
+node = "latest"
+ripgrep = "latest"
+starship = "latest"
+usage = "latest"
 "npm:@fission-ai/openspec" = "latest"
-ripgrep = "15"
-usage = "5"
-copilot = "latest"
 
 [settings]
 minimum_release_age = "2w"

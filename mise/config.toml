@@ -1,16 +1,15 @@
 [tools]
+ast-grep = "latest"
+bun = "latest"
+fzf = "latest"
 gitleaks = "latest"
-go = "1"
-k6 = "1"
-lazydocker = "latest"
-lazygit = "latest"
-node = "25"
-prettier = "3"
-redis-cli = "8"
-ruff = "latest"
-rust = "1"
-rust-analyzer = "latest"
-taplo = "latest"
-tombi = "latest"
-usage = "2"
-uv = "latest"
+"npm:@fission-ai/openspec" = "latest"
+ripgrep = "15"
+usage = "5"
+copilot = "latest"
+
+[settings]
+minimum_release_age = "2w"
+
+[settings.npm]
+package_manager = "bun"

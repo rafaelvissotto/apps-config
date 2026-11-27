@@ -12,7 +12,7 @@ ZSH_THEME="fwalch"
 HYPHEN_INSENSITIVE="true"
 COMPLETION_WAITING_DOTS="true"
 
-zstyle ':omz:update' mode reminder
+zstyle ':omz:update' mode disabled
 
 plugins=(
     colored-man-pages

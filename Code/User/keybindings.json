@@ -2,34 +2,87 @@
 [
   {
     "key": "ctrl+'",
-    "command": "workbench.action.terminal.toggleTerminal"
+    "command": "workbench.action.terminal.toggleTerminal",
   },
   {
     "key": "alt+left",
     "command": "workbench.action.navigateBack",
-    "when": "canNavigateBack"
+    "when": "canNavigateBack",
   },
   {
     "key": "alt+right",
     "command": "workbench.action.navigateForward",
-    "when": "canNavigateForward"
+    "when": "canNavigateForward",
   },
   {
     "key": "ctrl+shift+,",
-    "command": "workbench.action.openSettingsJson"
+    "command": "workbench.action.openSettingsJson",
   },
   {
     "key": "ctrl+k ctrl+shift+s",
-    "command": "workbench.action.openGlobalKeybindingsFile"
+    "command": "workbench.action.openGlobalKeybindingsFile",
   },
   {
     "key": "ctrl+alt+=",
     "command": "workbench.files.action.createFolderFromExplorer",
-    "when": "viewContainer.workbench.view.explorer.enabled"
+    "when": "viewContainer.workbench.view.explorer.enabled",
   },
   {
     "key": "ctrl+=",
     "command": "workbench.files.action.createFileFromExplorer",
-    "when": "viewContainer.workbench.view.explorer.enabled"
+    "when": "viewContainer.workbench.view.explorer.enabled",
+  },
+  {
+    "key": "shift+alt+r",
+    "command": "workbench.action.terminal.runSelectedText",
+    "when": "editorFocus",
+  },
+  {
+    "key": "ctrl+shift+/",
+    "command": "workbench.action.chat.open",
+    "when": "!chatSetupDisabledInWorkspace && !chatSetupHidden",
+  },
+  {
+    "key": "ctrl+alt+i",
+    "command": "-workbench.action.chat.open",
+    "when": "!chatSetupDisabledInWorkspace && !chatSetupHidden",
+  },
+  {
+    "key": "ctrl+alt+j",
+    "command": "workbench.action.toggleMaximizedPanel",
+  },
+  {
+    "key": "shift+down",
+    "command": "workbench.action.terminal.scrollDown",
+    "when": "terminalFocusInAny && terminalHasBeenCreated && !terminalAltBufferActive || terminalFocusInAny && terminalProcessSupported && !terminalAltBufferActive",
+  },
+  {
+    "key": "ctrl+shift+down",
+    "command": "-workbench.action.terminal.scrollDown",
+    "when": "terminalFocusInAny && terminalHasBeenCreated && !terminalAltBufferActive || terminalFocusInAny && terminalProcessSupported && !terminalAltBufferActive",
+  },
+  {
+    "key": "shift+up",
+    "command": "workbench.action.terminal.scrollUp",
+    "when": "terminalFocusInAny && terminalHasBeenCreated && !terminalAltBufferActive || terminalFocusInAny && terminalProcessSupported && !terminalAltBufferActive",
+  },
+  {
+    "key": "ctrl+shift+up",
+    "command": "-workbench.action.terminal.scrollUp",
+    "when": "terminalFocusInAny && terminalHasBeenCreated && !terminalAltBufferActive || terminalFocusInAny && terminalProcessSupported && !terminalAltBufferActive",
+  },
+  {
+    "key": "ctrl+n",
+    "command": "workbench.action.terminal.newInActiveWorkspace",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+shift+/",
+    "command": "workbench.action.toggleMaximizedAuxiliaryBar",
+    "when": "chatIsEnabled && inChatInput"
+  },
+  {
+    "key": "ctrl+alt+e",
+    "command": "-rest-client.switch-environment"
   }
 ]

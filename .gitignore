@@ -3,6 +3,7 @@
 !.gitignore_local
 !README.md
 !TODO.md
+!starship.toml
 
 !gitrc
 !konsolerc
@@ -14,6 +15,9 @@
 
 !/mise/
 !/mise/**
+
+!/starship/
+!/starship/**
 
 !/vim/
 !/vim/**

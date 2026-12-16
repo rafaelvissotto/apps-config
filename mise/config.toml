@@ -7,10 +7,7 @@ node = "latest"
 ripgrep = "latest"
 starship = "latest"
 usage = "latest"
-"npm:@fission-ai/openspec" = "latest"
 
 [settings]
 minimum_release_age = "2w"
 
-[settings.npm]
-package_manager = "bun"

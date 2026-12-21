@@ -2,10 +2,14 @@
 add_newline = false
 
 # prompt look
-format = "[$hostname$directory$git_branch$git_status]($style)"
+format = "[$hostname$directory$git_branch$git_status$username]($style)"
 
 [hostname]
 format = "[$ssh_symbol]($style)"
+
+[username]
+show_always = true
+format = '[\$ ](bold green)'
 
 [directory]
 truncation_length = 2
@@ -17,15 +21,15 @@ repo_root_format  = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($
 format = "[$symbol$branch(:$remote_branch)]($style) "
 
 [git_status]
-format     = '[$all_status]($style) '
-ahead      = "⇡${count} "
-diverged   = "⇕⇡${ahead_count}⇣${behind_count} "
-behind     = "⇣${count} "
+format     = '[$all_status]($style)'
+ahead      = "⇡${count}"
+diverged   = "⇕⇡${ahead_count}⇣${behind_count}"
+behind     = "⇣${count}"
 conflicted = " "
 up_to_date = " "
 untracked  = "? "
 modified   = " "
-stashed    = "\\$"
+stashed    = "S"
 staged     = "+"
 renamed    = "»"
 deleted    = "✘"
